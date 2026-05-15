@@ -1,6 +1,6 @@
 # Pythagorean tree
 
-Interactive Streamlit app for exploring the [Pythagorean tree fractal](https://en.wikipedia.org/wiki/Pythagorean_tree_(fractal)).
+Interactive Streamlit app for exploring the [Pythagoras tree fractal](https://en.wikipedia.org/wiki/Pythagoras_tree_(fractal)).
 
 ## Inspiration
 
