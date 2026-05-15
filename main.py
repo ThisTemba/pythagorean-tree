@@ -1,5 +1,5 @@
 def main():
-    print("Hello from pythagorean-tree!")
+    print("Hello from pythagoras-tree!")
 
 
 if __name__ == "__main__":

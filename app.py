@@ -1,7 +1,7 @@
 import streamlit as st
 import streamlit.components.v1 as components
 
-st.set_page_config(page_title="Pythagorean tree", layout="wide")
+st.set_page_config(page_title="Pythagoras tree", layout="wide")
 
 st.markdown(
     """
@@ -27,7 +27,7 @@ html = """
   </div>
   <div id="controlPanel">
     <header class="panel-head">
-      <h1 class="panel-title">Pythagorean tree</h1>
+      <h1 class="panel-title">Pythagoras tree</h1>
       <p class="panel-sub">Pick a preset to start, then tweak.</p>
     </header>
 
@@ -982,7 +982,7 @@ html = """
       URL.revokeObjectURL(url);
       canvas.toBlob((pngBlob) => {
         const link = document.createElement('a');
-        link.download = `pythagorean-tree-${aspect.replace(':', 'x')}.png`;
+        link.download = `pythagoras-tree-${aspect.replace(':', 'x')}.png`;
         link.href = URL.createObjectURL(pngBlob);
         link.click();
         setTimeout(() => URL.revokeObjectURL(link.href), 1000);
